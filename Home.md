@@ -31,4 +31,4 @@ How the program grows over multiple years, earns expectations and reputation, an
 The complete production plan for the game’s art, models, animation, UI, audio, environments, and technical assets.
 
 ### [Development Roadmap](Development-Roadmap)
-The long term development goals and deadlines
+The long term development goals and deadlines.
