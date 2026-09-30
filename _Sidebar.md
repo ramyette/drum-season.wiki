@@ -14,4 +14,4 @@
 
 ### Production
 
-- [Game Design Document](Game-Design-Document)
+- [Production Bible](Production-Bible)
