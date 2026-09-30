@@ -1,7 +1,7 @@
 # Core Game Loop
 In Drum Season, the player manages a fictional high school indoor percussion program across repeated November-April seasons. Each week, they assign performers to instruments, schedule rehearsals, manage morale and finances, select competitions, and develop the program's reputation. Competition results determine income, prestige, class placement, and next season's expectations. The long term goal is to develop a program from Novice up to World Class while sustaining a healthy, financially stable team.
 
-# Why?
+## Why?
 The game's purpose is to allow the user to feel satisfied from building up a good line of players. The game is designed for people that have knowledge about or have participated in drumline, and can be an extension of that memory.
 
 # Your Job
