@@ -6,4 +6,4 @@ placeholder
 
 > End of Game Design
 
-[Production](Production-Bible)
+[View Production](Production-Bible)
