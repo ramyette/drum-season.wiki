@@ -2,11 +2,9 @@ Welcome to the Drum Season Wiki. A Ramyette game about drumline.
 
 Everything you need to know about Drum Season is defined in the following pages:
 
-# Overview
+# Game Design
 
 ### [Game Overview](Game-Overview)
-
-# Game Design
 
 ### [Player Roster and Statistics](Player-Roster-and-Statistics)
 
