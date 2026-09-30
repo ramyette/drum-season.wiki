@@ -1,3 +1,3 @@
-[Home](Home) · [Game Design](Game-Overview) · [Production Bible](Production-Bible)
+[Home](Home) · [Design](Game-Overview) · [Production](Production-Bible)
 
 Drum Season Wiki
