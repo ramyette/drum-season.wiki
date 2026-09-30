@@ -1,22 +1,10 @@
-# 3D Models
-(and animations, textures, etc)
+# Production Bible
 
-# UI / HUD / Icons
-
-
-# Menu Flow
-
-
-# Music and Ambience
-
-
-# Sound effects
-
-
-# Art Direction
-(and visual references)
-
-# Technical Requirements
-(save data, settings, accessibility)
-
-# Asset Checklist
+## Technical Requirements
+## Art Direction
+## Environments and Interactive Spaces
+## Characters and Instruments
+## Animation Requirements
+## UI and Menu Design
+## Audio Requirements
+## Asset Checklist
