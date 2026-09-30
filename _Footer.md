@@ -1,5 +1,3 @@
-[Previous](Previous-Page) · [Home](Home) · [Next](Next-Page)
-
-[View source](https://github.com/ramyette/drum-season)
+[Home](Home) · [Game Design](Game-Overview) · [Production Document](Game-Design-Document)
 
 Drum Season Wiki
