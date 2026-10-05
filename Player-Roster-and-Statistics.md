@@ -16,6 +16,8 @@ One way that a player work around this is taking a 2 week break from competition
 
 ## Student
 
+A student contains the following variables:
+
 * name
   * A randomly generated, editable name selected from the game's name lists.
 * gender
@@ -28,6 +30,8 @@ One way that a player work around this is taking a 2 week break from competition
   * Represents the student's current satisfaction, motivation, and willingness to perform.
 * [relationships](#relationships)
   * Tracks meaningful connections with other students. **TBD**
+
+Their skill and morale values will be displayed when a player is selected.
 
 ## Grade
 
